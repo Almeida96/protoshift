@@ -1,0 +1,11 @@
+syntax = "proto3";
+package checkout;
+
+message Order {
+  uint64 customer_id = 1;
+  string receipt = 2;
+  reserved 3;
+  reserved "warehouse_note";
+  uint32 attempts = 4;
+  string currency = 5;
+}
